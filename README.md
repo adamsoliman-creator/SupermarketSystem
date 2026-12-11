@@ -1,4 +1,3 @@
-# SupermarketSystem
 # Supermarket System
 
 This is a Java project for managing supermarket stock and distribution.
