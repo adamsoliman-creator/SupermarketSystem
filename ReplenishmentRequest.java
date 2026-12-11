@@ -1,6 +1,7 @@
 
 public class ReplenishmentRequest {
 
+
     // Request information
     private String requestID;
     private String storeID;
@@ -10,6 +11,9 @@ public class ReplenishmentRequest {
     private int currentStock;
 
     private String priority;
+
+
+
 
     // Constructor
     public ReplenishmentRequest(String requestID, String storeID,
@@ -25,35 +29,56 @@ public class ReplenishmentRequest {
 
     }
 
+
+
+
     // Get request ID
     public String getRequestID() {
         return requestID;
     }
 
-    // Get store ID
+
+
+
+    // Get store IDD
     public String getStoreID() {
         return storeID;
     }
+
+
+
 
     // Get product ID
     public String getProductID() {
         return productID;
     }
 
+
+
+
     // Get required quantity
     public int getQuantityRequired() {
         return quantityRequired;
     }
+
+
+
 
     // Get current stock
     public int getCurrentStock() {
         return currentStock;
     }
 
+
+
+
     // Get priority
     public String getPriority() {
         return priority;
     }
+
+
+
 
     // Update request priority
     public void setPriority(String priority) {

@@ -3,8 +3,12 @@ import java.util.ArrayList;
 
 public class RequestManager {
 
+
+    
     // Store replenishment requests
     private ArrayList<ReplenishmentRequest> requests;
+
+
 
     // Constructor
     public RequestManager() {
@@ -13,6 +17,8 @@ public class RequestManager {
 
     }
 
+
+
     // Register a new request
     public void addRequest(ReplenishmentRequest request) {
 
@@ -20,10 +26,14 @@ public class RequestManager {
 
     }
 
+
+
     // Process replenishment requests
     public void processRequests(InventoryManager inventoryManager) {
 
         String[] priorities = {"High", "Medium", "Low"};
+
+
 
         // Process requests according to priority
         for (int p = 0; p < priorities.length; p++) {
@@ -36,6 +46,8 @@ public class RequestManager {
 
                     store selectedStore = null;
                     DistributionCentre selectedCentre = null;
+
+
 
                     // Find the store
                     for (int s = 0; s < inventoryManager.getStores().size(); s++) {
@@ -51,7 +63,10 @@ public class RequestManager {
 
                     }
 
-                    // Find a distribution centre with enough stock
+
+
+                    
+                    // Find distribution centre with enough stock
                     for (int d = 0; d < inventoryManager.getCentres().size(); d++) {
 
                         DistributionCentre currentCentre =
@@ -66,6 +81,9 @@ public class RequestManager {
                         }
 
                     }
+
+
+
 
                     // Allocate stock if everything is available
                     if (selectedStore != null && selectedCentre != null) {
@@ -96,6 +114,9 @@ public class RequestManager {
 
     }
 
+
+
+
     // Display remaining requests
     public void displayRequests() {
 
@@ -106,6 +127,9 @@ public class RequestManager {
 
             System.out.println("Priority: "
                     + requests.get(i).getPriority());
+
+
+
 
         }
 

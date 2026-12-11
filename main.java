@@ -123,6 +123,10 @@ public class main {
 
             }
 
+
+
+
+            
             // View distribution centre stock
             else if (choice == 3) {
 

@@ -3,12 +3,16 @@ import java.util.HashMap;
 
 public class DistributionCentre {
 
-    // Distribution centre information
+    // Distribution centre info
     private String centreID;
     private String centreName;
 
-    // Distribution centre inventory
+
+    
+    // Dc inventory
     private HashMap<String, Integer> inventory;
+
+
 
     // Constructor
     public DistributionCentre(String centreID, String centreName) {
@@ -20,17 +24,23 @@ public class DistributionCentre {
 
     }
 
-    // Get distribution centre ID
+
+
+    // Get dc ID
     public String getCentreID() {
         return centreID;
     }
 
-    // Get distribution centre name
+
+
+    // Get dc name
     public String getCentreName() {
         return centreName;
     }
 
-    // Add stock to distribution centre
+
+
+    // Add stock to dc
     public void addStock(String productID, int quantity) {
 
         int currentStock = inventory.getOrDefault(productID, 0);
@@ -39,6 +49,8 @@ public class DistributionCentre {
 
     }
 
+
+
     // Get available stock
     public int getStock(String productID) {
 
@@ -46,7 +58,9 @@ public class DistributionCentre {
 
     }
 
-    // Remove stock from distribution centre
+
+
+    // Remove stock from dc
     public void removeStock(String productID, int quantity) {
 
         int currentStock = getStock(productID);
